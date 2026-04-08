@@ -1,5 +1,0 @@
-2026.04.08 12:27:40 INFO  Started: Metals version 1.6.7 in folders 'C:\Users\morgan.graves\Documents\Epic Scala Collab' for client Visual Studio Code 1.115.0.
-2026.04.08 12:27:40 INFO  Memory monitor started
-2026.04.08 12:27:40 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
-2026.04.08 12:27:41 INFO  no build target found for C:\Users\morgan.graves\Documents\Epic Scala Collab\putcodehere.scala. Using presentation compiler with project's scala-library version: 3.3.7
-2026.04.08 12:27:42 INFO  no build target found for C:\Users\morgan.graves\Documents\Epic Scala Collab\putcodehere.scala. Using presentation compiler with project's scala-library version: 3.3.7
